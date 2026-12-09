@@ -41,3 +41,12 @@ To run this project locally, follow these steps:
 ## Usage
 
 Feel free to explore and modify the code to customize the Christmas tree animation to your liking. The project is a great way to learn about web animations using GSAP and to get into the festive spirit!
+
+---
+
+## ☕ Support Developer
+
+If you find this project helpful, consider supporting the developer:
+
+- **Saweria:** https://saweria.co/fiqtor
+- **Buy Me a Coffee:** https://buymeacoffee.com/fiqtor
